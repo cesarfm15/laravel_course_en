@@ -1,0 +1,22 @@
+# Archivos y carpetas del sistema
+.DS_Store
+*.log
+*.cache
+
+# Entorno Laravel
+src/vendor/
+src/node_modules/
+src/storage/
+src/bootstrap/cache/
+src/.env
+
+# Docker
+*.pid
+*.tar
+*.log
+.env
+
+# Comandos temporales
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
